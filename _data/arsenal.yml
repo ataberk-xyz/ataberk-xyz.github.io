@@ -29,6 +29,8 @@
   severity_class: "sev-high"
   impact: "maliciously crafted disk image → unexpected system termination or kernel memory corruption"
   status_line: "FIXED — macOS Golden Gate 27.3, Sequoia 15.8.4, Tahoe 26.7.4 · CVSS not yet assigned (NVD: Awaiting Analysis)"
+  poc_url: "https://gist.github.com/ataberk-xyz/c428229d4da21cb6868d1345f1f6d131"
+  poc_label: "gist.github.com/ataberk-xyz/c428229…"
 - file: ghsa-ppr3-83x7-g97w.md
   status: accepted
   desc: "Kata Containers — Dragonball guest-to-host escape via virtio OOB write"
