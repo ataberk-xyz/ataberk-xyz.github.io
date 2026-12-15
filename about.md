@@ -39,7 +39,8 @@ description: "Senior Security Engineer at Midas. 7+ years across smart contract 
   <div class="ai-row"><span class="ai-name">n-day research on a Microsoft SQL Server stack overflow — analyzed the bug, wrote a working exploit (<a href="/vulnerability-research/2021/02/06/discovering-an-undisclosed-stack-overflow-vulnerability-in-mssql-server-cve-2019-1068.html">writeup</a>)</span><span class="ai-fill"></span><span class="ai-tag">CVE-2019-1068</span></div>
   <div class="ai-row"><span class="ai-name"><a href="https://www.t-mobile.cz/bug-bounty/zed-slavy">T-Mobile Hall of Fame</a> — XSS, SQLi, RCE</span><span class="ai-fill"></span><span class="ai-tag">HOF</span></div>
   <div class="ai-row"><span class="ai-name">Mail.ru Hall of Fame — Cross-Site Scripting</span><span class="ai-fill"></span><span class="ai-tag">HOF</span></div>
-  <div class="ai-row"><span class="ai-name"><a href="https://support.apple.com/en-us/100100">Apple Security Acknowledgments</a> — kernel and filesystem memory-safety findings (cd9660, msdosfs)</span><span class="ai-fill"></span><span class="ai-tag">HOF</span></div>
+  <div class="ai-row"><span class="ai-name"><a href="https://support.apple.com/en-us/149035">Apple Security Acknowledgments</a> — cd9660 kernel panic via crafted disk image</span><span class="ai-fill"></span><span class="ai-tag">HOF</span></div>
+  <div class="ai-row"><span class="ai-name"><a href="https://support.apple.com/en-us/150143">Apple Security Acknowledgments</a> — fsck_msdos out-of-bounds write</span><span class="ai-fill"></span><span class="ai-tag">HOF</span></div>
   <div class="ai-row"><span class="ai-name"><a href="https://github.com/gossipcat-ai/gossipcat-ai">gossipcat-ai</a> — multi-agent code-review orchestrator (TypeScript / MCP); agents cross-verify findings against real code to filter hallucinations</span><span class="ai-fill"></span><span class="ai-tag">OSS</span></div>
 </div>
 
