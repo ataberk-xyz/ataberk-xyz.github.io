@@ -92,14 +92,13 @@
   poc_url: "https://gist.github.com/ataberk-xyz/2c387bbc201a6ab0d6ed0c4cb610d86a"
   poc_label: "gist.github.com/ataberk-xyz/2c387bbc2…"
 - file: cve-2026-145378.md
-  status: embargoed
-  redact: true
+  status: accepted
   desc: "Apple macOS — fsck_msdos out-of-bounds write, crafted disk image"
   target: "macOS < 15.8.4 / < 26.7.4 / < 27.3 (fsck_msdos)"
   advisory: "CVE-2026-145378 · CWE-787"
   advisory_url: "https://support.apple.com/en-us/150143"
   severity: "PENDING"
-  severity_class: "sev-med"
+  severity_class: "sev-high"
   impact: "maliciously crafted disk image → unexpected system termination or kernel memory corruption"
   status_line: "FIXED — macOS Golden Gate 27.3, Sequoia 15.8.4, Tahoe 26.7.4 · CVSS not yet assigned (NVD: Awaiting Analysis)"
 - file: cve-2019-19493.md
