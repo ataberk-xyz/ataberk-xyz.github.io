@@ -7,6 +7,18 @@
 # embargoed entry for a finding whose ADVISORY isn't public yet (unpublished/
 # draft/triage) — that's a different, unsafe case; don't tease an unfixed
 # bug. New entries: insert in score order, don't just append.
+- file: cve-2026-145378.md
+  status: accepted
+  desc: "Apple macOS — msdosfs winChkName negative-index OOB stack write"
+  target: "macOS ≤ 27.2 (msdosfs.kext), Sequoia ≤ 15.8.3, Tahoe ≤ 26.7.3"
+  advisory: "CVE-2026-145378 · CWE-787"
+  advisory_url: "https://support.apple.com/en-us/150143"
+  severity: "CRITICAL 9.8"
+  severity_class: "sev-crit"
+  impact: "malformed long-filename directory entry → negative array index → attacker-controlled stack OOB write → kernel memory corruption / unexpected termination"
+  status_line: "FIXED — macOS Golden Gate 27.3, Sequoia 15.8.4, Tahoe 26.7.4"
+  poc_url: "https://gist.github.com/ataberk-xyz/c428229d4da21cb6868d1345f1f6d131"
+  poc_label: "gist.github.com/ataberk-xyz/c428229d…"
 - file: cve-2026-73864.md
   status: accepted
   desc: "install-artifact-from-github — install-time RCE, no integrity check"

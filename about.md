@@ -47,6 +47,7 @@ description: "Senior Security Engineer at Midas. 7+ years across smart contract 
 <h2 class="about-h">Security advisories</h2>
 <p class="about-note">Found and responsibly disclosed in widely-used software. Full writeups and PoCs: <a href="/arsenal">Arsenal →</a></p>
 <div class="about-index">
+  <a class="ai-row" href="https://support.apple.com/en-us/150143"><span class="ai-name">Apple macOS — msdosfs winChkName negative-index OOB stack write</span><span class="ai-fill"></span><span class="ai-tag">CVE-2026-145378</span></a>
   <a class="ai-row" href="https://github.com/kata-containers/kata-containers/security/advisories/GHSA-ppr3-83x7-g97w"><span class="ai-name">Kata Containers — Dragonball guest-to-host escape via virtio OOB write</span><span class="ai-fill"></span><span class="ai-tag">GHSA-ppr3-83x7-g97w</span></a>
   <a class="ai-row" href="https://support.apple.com/en-us/149035"><span class="ai-name">Apple macOS — cd9660 kernel crash via crafted disk image</span><span class="ai-fill"></span><span class="ai-tag">CVE-2026-84567</span></a>
   <a class="ai-row" href="https://support.apple.com/en-us/150143"><span class="ai-name">Apple macOS — fsck_msdos out-of-bounds write, crafted disk image</span><span class="ai-fill"></span><span class="ai-tag">CVE-2026-145378</span></a>
