@@ -9,8 +9,8 @@
 # bug. New entries: insert in score order, don't just append.
 - file: cve-2026-145378.md
   status: accepted
-  desc: "Apple macOS — msdosfs winChkName negative-index OOB stack write"
-  target: "macOS ≤ 27.2 (msdosfs.kext), Sequoia ≤ 15.8.3, Tahoe ≤ 26.7.3"
+  desc: "Apple macOS — fsck_msdos out-of-bounds write, crafted disk image"
+  target: "macOS < 15.8.4 / < 26.7.4 / < 27.3 (fsck_msdos)"
   advisory: "CVE-2026-145378 · CWE-787"
   advisory_url: "https://support.apple.com/en-us/150143"
   severity: "CRITICAL 9.8"
@@ -18,7 +18,7 @@
   impact: "malformed long-filename directory entry → negative array index → attacker-controlled stack OOB write → kernel memory corruption / unexpected termination"
   status_line: "FIXED — macOS Golden Gate 27.3, Sequoia 15.8.4, Tahoe 26.7.4"
   poc_url: "https://gist.github.com/ataberk-xyz/c428229d4da21cb6868d1345f1f6d131"
-  poc_label: "gist.github.com/ataberk-xyz/c428229d…"
+  poc_label: "gist.github.com/ataberk-xyz/c428229…"
 - file: cve-2026-73864.md
   status: accepted
   desc: "install-artifact-from-github — install-time RCE, no integrity check"
@@ -31,18 +31,6 @@
   status_line: "FIXED — 1.7.0"
   poc_url: "https://gist.github.com/ataberk-xyz/e28f6d221e4d745da1773f6d17e3b8e4"
   poc_label: "gist.github.com/ataberk-xyz/e28f6d2…"
-- file: cve-2026-145378.md
-  status: accepted
-  desc: "Apple macOS — fsck_msdos out-of-bounds write, crafted disk image"
-  target: "macOS < 15.8.4 / < 26.7.4 / < 27.3 (fsck_msdos)"
-  advisory: "CVE-2026-145378 · CWE-787"
-  advisory_url: "https://support.apple.com/en-us/150143"
-  severity: "HIGH (pending CVSS)"
-  severity_class: "sev-high"
-  impact: "maliciously crafted disk image → unexpected system termination or kernel memory corruption"
-  status_line: "FIXED — macOS Golden Gate 27.3, Sequoia 15.8.4, Tahoe 26.7.4 · CVSS not yet assigned (NVD: Awaiting Analysis)"
-  poc_url: "https://gist.github.com/ataberk-xyz/c428229d4da21cb6868d1345f1f6d131"
-  poc_label: "gist.github.com/ataberk-xyz/c428229…"
 - file: ghsa-ppr3-83x7-g97w.md
   status: accepted
   desc: "Kata Containers — Dragonball guest-to-host escape via virtio OOB write"
